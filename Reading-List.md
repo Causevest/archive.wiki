@@ -1,4 +1,4 @@
-A list of useful articles with summaries and descriptions.
+# A list of useful articles with summaries and descriptions.
 
 [Mastering Bitcoin](https://www.amazon.com/Mastering-Bitcoin-Unlocking-Digital-Cryptocurrencies/dp/1449374042) is a good book the goes into detail about the Bitcoin Core client.
 
