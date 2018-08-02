@@ -1,1 +1,1 @@
-Welcome to the analysis wiki!
+Welcome to the archive wiki!
