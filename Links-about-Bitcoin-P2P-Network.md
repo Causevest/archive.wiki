@@ -8,8 +8,6 @@ http://wiki.p2pfoundation.net/Bitcoin
 
 https://www.coursera.org/learn/cryptocurrency/lecture/neykl/bitcoin-transactions#
 
-Welcome to the archive wiki!
-
 Libraries
 
 https://github.com/sebicas/bitcoin-sniffer
