@@ -7,3 +7,39 @@ http://wiki.p2pfoundation.net/Bitcoin
 "Mastering Bitcoin" chapter 8
 
 https://www.coursera.org/learn/cryptocurrency/lecture/neykl/bitcoin-transactions#
+
+Welcome to the archive wiki!
+
+Libraries
+
+https://github.com/sebicas/bitcoin-sniffer
+
+https://github.com/libbitcoin/libbitcoin-network
+
+https://github.com/bitprim/bitprim-network
+
+https://github.com/petertodd/python-bitcoinlib
+
+Helpful Links
+
+https://medium.com/coinmonks/the-bitcoin-network-6713cb8713d
+
+https://www.hindawi.com/journals/misy/2018/2159082/
+
+https://www.hindawi.com/journals/misy/2018/2159082/fig3/
+
+https://stackoverflow.com/a/41708702/4364985
+
+https://decentralize.today/connecting-to-the-bitcoin-peer-to-peer-network-5c27209efa4
+
+https://bitcoin.stackexchange.com/a/40378
+
+Bitcoin specific code for networking (?)
+
+https://github.com/bitcoin/bitcoin/blob/master/src/net.cpp
+
+Helpful pages on the Book 
+
+- 341
+- 352
+- 408
