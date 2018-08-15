@@ -5,7 +5,7 @@ https://en.wikipedia.org/wiki/Bitcoin_network
 * The wikipeda post on Bitcoin has some scattered information on the P2P Network, but mostly is about other aspects of the protocol
 
 https://en.bitcoin.it/wiki/Network
-*Good overall introduction of message types.
+* Good overall introduction of message types.
 
 "Mastering Bitcoin" chapter 8
 * Page 359 is particularly useful.
