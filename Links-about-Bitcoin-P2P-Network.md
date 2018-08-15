@@ -2,8 +2,7 @@ https://decentralize.today/connecting-to-the-bitcoin-peer-to-peer-network-5c2720
 * A short post on how bitcoin nodes begin communication.
 
 https://en.wikipedia.org/wiki/Bitcoin_network
-
-http://wiki.p2pfoundation.net/Bitcoin
+* The wikipeda post on Bitcoin has some scattered information on the P2P Network, but mostly is about other aspects of the protocol
 
 "Mastering Bitcoin" chapter 8
 
