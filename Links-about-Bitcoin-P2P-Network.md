@@ -5,8 +5,10 @@ https://en.wikipedia.org/wiki/Bitcoin_network
 * The wikipeda post on Bitcoin has some scattered information on the P2P Network, but mostly is about other aspects of the protocol
 
 "Mastering Bitcoin" chapter 8
+* Page 359 is particularly useful.
 
 https://www.coursera.org/learn/cryptocurrency/lecture/neykl/bitcoin-transactions#
+
 
 https://www.p2pfisy.com/wp-content/uploads/2017/04/P2PFISY2016_paper_32-min.pdf
 
