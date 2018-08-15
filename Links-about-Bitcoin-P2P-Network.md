@@ -1,5 +1,5 @@
 https://decentralize.today/connecting-to-the-bitcoin-peer-to-peer-network-5c27209efa4
-A short post on how bitcoin nodes begin communication.
+* A short post on how bitcoin nodes begin communication.
 
 https://en.wikipedia.org/wiki/Bitcoin_network
 
