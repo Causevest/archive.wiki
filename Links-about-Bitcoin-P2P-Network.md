@@ -40,6 +40,10 @@ Bitcoin specific code for networking (?)
 
 https://github.com/bitcoin/bitcoin/blob/master/src/net.cpp
 
+https://en.bitcoin.it/wiki/Network
+
+https://we.lovebitco.in/  (Good introduction for beginners)
+
 Helpful pages on the Book 
 
 - 341
