@@ -34,6 +34,8 @@ https://decentralize.today/connecting-to-the-bitcoin-peer-to-peer-network-5c2720
 
 https://bitcoin.stackexchange.com/a/40378
 
+https://arxiv.org/pdf/1704.01414.pdf
+
 Bitcoin specific code for networking (?)
 
 https://github.com/bitcoin/bitcoin/blob/master/src/net.cpp
