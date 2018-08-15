@@ -4,6 +4,9 @@ https://decentralize.today/connecting-to-the-bitcoin-peer-to-peer-network-5c2720
 https://en.wikipedia.org/wiki/Bitcoin_network
 * The wikipeda post on Bitcoin has some scattered information on the P2P Network, but mostly is about other aspects of the protocol
 
+https://en.bitcoin.it/wiki/Network
+*Good overall introduction of message types.
+
 "Mastering Bitcoin" chapter 8
 * Page 359 is particularly useful.
 
@@ -42,7 +45,6 @@ Bitcoin specific code for networking (?)
 
 https://github.com/bitcoin/bitcoin/blob/master/src/net.cpp
 
-https://en.bitcoin.it/wiki/Network
 
 https://we.lovebitco.in/  (Good introduction for beginners)
 
