@@ -24,3 +24,8 @@ https://github.com/ethereum/wiki/wiki/Ethereum-Wire-Protocol
 
 ÐΞVp2p Wire Protocol
 https://github.com/ethereum/wiki/wiki/ÐΞVp2p-Wire-Protocol
+
+### Node identity and reputation
+The identity of a ÐΞVp2p node is a secp256k1 public key.
+
+Nodes are free to store ratings for given IDs (how useful the node has been in the past) and give preference accordingly. Nodes may also track node IDs (and their provenance) in order to help determine potential man-in-the-middle attacks. Clients are free to mark down new nodes and use the node ID as a means of determining a node's reputation.
