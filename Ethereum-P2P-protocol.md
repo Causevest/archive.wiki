@@ -13,3 +13,9 @@ RLPx does not attempt to prescribe which nodes should be used as directly connec
 
 Node Discovery Protocol v4
 https://github.com/ethereum/devp2p/blob/master/discv4.md
+
+
+***
+
+Ethereum Wire Protocol
+https://github.com/ethereum/wiki/wiki/Ethereum-Wire-Protocol
