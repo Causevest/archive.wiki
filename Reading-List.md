@@ -10,3 +10,5 @@
 * [Diving into other people's code](http://www.lihaoyi.com/post/DivingIntoOtherPeoplesCode.html). This is a great article on how to read and work with other people's code, and what the expereince is like. Not directly related to blockchains, but coding in general.
 
 * http://wiki.p2pfoundation.net/Bitcoin. A general article covering a wide range of Bitcoin topics
+
+* [Python learners] https://wiki.python.org/moin/BeginnersGuide - Starting point for new comers. Here a one can find links to other useful material. Also there are a lot of online tutorials, videos (eg. youtube) are available.
