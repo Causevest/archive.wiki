@@ -19,3 +19,8 @@ https://github.com/ethereum/devp2p/blob/master/discv4.md
 
 Ethereum Wire Protocol
 https://github.com/ethereum/wiki/wiki/Ethereum-Wire-Protocol
+
+***
+
+ÐΞVp2p Wire Protocol
+https://github.com/ethereum/wiki/wiki/ÐΞVp2p-Wire-Protocol
