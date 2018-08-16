@@ -1,7 +1,7 @@
 ### Ethereum P2P Node Discovery and Routing
 https://rchain.atlassian.net/wiki/spaces/CORE/pages/15564804/Ethereum+P2P+Node+Discovery+and+Routing
 
-### Connecting to Peers 
+### Connecting to the Network 
 https://github.com/ethereum/go-ethereum/wiki/Connecting-to-the-network
 
 ### Discovery Protocol
