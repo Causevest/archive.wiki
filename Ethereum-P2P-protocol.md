@@ -46,3 +46,8 @@ Known: authInitiator = E(remote-pubk, S(ephemeral-privk, token ^ nonce) || H(eph
 
 static-shared-secret = ecdh.agree(privkey, remote-pubk)
 ephemeral-shared-secret = ecdh.agree(ephemeral-privk, remote-ephemeral-pubk)
+
+***
+
+The peer to peer package (go-ethereum/p2p) 
+https://github.com/ethereum/go-ethereum/wiki/Peer-to-Peer
