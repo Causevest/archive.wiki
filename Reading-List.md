@@ -11,4 +11,4 @@
 
 * http://wiki.p2pfoundation.net/Bitcoin. A general article covering a wide range of Bitcoin topics
 
-* [Python learners](https://wiki.python.org/moin/BeginnersGuide) - Starting point for new comers. Here a one can find links to other useful material. Also there are a lot of online tutorials, videos (eg. youtube) are available.
+* [Python learners](https://wiki.python.org/moin/BeginnersGuide) - Starting point for new comers. Here one can find links to other useful material. Also there are a lot of online tutorials, videos (eg. youtube) are available in general.
