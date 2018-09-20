@@ -6,4 +6,7 @@ And their technique for fix malleability is Bitcoin-based timed commitment schem
 This is schema of this protocol.
 ![](https://ibb.co/jKK8NK)
 
+Links:
+https://eprint.iacr.org/2013/784.pdf
+
 
