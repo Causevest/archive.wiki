@@ -8,5 +8,6 @@ This is schema of this protocol.
 
 Links:
 https://eprint.iacr.org/2013/784.pdf
+https://www.quaxio.com/Bitcoin_Transaction_Malleability_in_2018.pdf
 
 
