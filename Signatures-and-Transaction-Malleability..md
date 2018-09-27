@@ -6,6 +6,7 @@ ________________________________________________________________________________
 SegWit's solution: separate all the malleable information from the transaction into a separate “witness data”. txid will be computed without it, the identifier will never be able to change, the problems will be fixed.
 
 + More transactions in a block. new SegWit blocks can include up to two times more transactions
++  Off-chain transaction and lightning network
 ____________________________________________________________________________________
 
 Another solution is made the transaction identifier and the transaction has explicitly different. A transaction identifier should be calculated by hashing the transaction after transforming all inputs to their signing form (input scripts blanked out).
