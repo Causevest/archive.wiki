@@ -1,5 +1,5 @@
-txid is a sha256d hash of all the fields of the transaction data.
-The mutability of txid do not permit the usage it as an identifier.
+A txid is a sha256d hash of all the fields of the transaction data.
+The mutability of txids do not permit the usage it as an identifier.
 An attacker can intercept a normal transaction and distribute the modified version through the network. 
 ___________________________________________________________________________________
 
