@@ -1,0 +1,24 @@
+Basically after generating a key-pair which is your Private and Public key. This is the algorithm that Bitcoin uses to generate an address. 
+
+1. Perform SHA-256 hashing on the public key
+
+   >0b7c28c9b7290c98d7438e70b3d3f7c848fbd7d1dc194ff83f4f7cc9b1378e98
+2. Perform RIPEMD-160 hashing on the result of SHA-256
+   >f54a5851e9372b87810a8e60cdd2e7cfd80b6e31
+3. Add version byte in front of RIPEMD-160 hash (0x00 for Main Network)
+   >00f54a5851e9372b87810a8e60cdd2e7cfd80b6e31
+
+**(note that below steps are the Base58Check encoding, which has multiple library options available implementing it)**
+
+4. Perform SHA-256 hash on the extended RIPEMD-160 result
+   >ad3c854da227c7e99c4abfad4ea41d71311160df2e415e713318c70d67c6b41c
+5. Perform SHA-256 hash on the result of the previous SHA-256 hash
+   >c7f18fe8fcbed6396741e58ad259b5cb16b7fd7f041904147ba1dcffabf747fd
+6. Take the first 4 bytes of the second SHA-256 hash. This is the address checksum
+   >c7f18fe8
+7. Add the 4 checksum bytes from stage 7 at the end of extended RIPEMD-160 hash from stage 4. This is the 25-byte binary Bitcoin Address.
+   >00f54a5851e9372b87810a8e60cdd2e7cfd80b6e31**c7f18fe8**
+8. Convert the result from a byte string into a base58 string using Base58Check encoding. This is the most commonly used Bitcoin Address format
+   >1PMycacnJaSqwwJqjawXBErnLsZ7RkXUAs
+
+Snipppet of Python code that implements this. 
